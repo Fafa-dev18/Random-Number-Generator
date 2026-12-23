@@ -2,7 +2,7 @@
 
 A practical and minimalist web-based number picker designed to generate random numbers within a custom minimum and maximum range.
 
-[**Live Demo 🚀**](https://fafa-dev18.github.io/Number-Generator/)
+[**Live Demo 🚀**](https://fafa-dev18.github.io/Random-Number-Generator/)
 
 ---
 
@@ -36,4 +36,4 @@ A practical and minimalist web-based number picker designed to generate random n
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Fafa-dev18/Number-Generator.git](https://github.com/Fafa-dev18/Number-Generator.git)
+   git clone [https://github.com/Fafa-dev18/Random-Number-Generator.git](https://github.com/Fafa-dev18/Random-Number-Generator.git)
